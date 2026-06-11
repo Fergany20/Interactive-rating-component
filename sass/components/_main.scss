@@ -2,3 +2,158 @@
 @use '../global/colors' as *;
 @use '../utils/functions' as f;
 @use '../utils/mixins' as m;
+
+body {
+    background-color: $neutral-950;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.main {
+    width: 100%;
+    max-width: min(90%, 500px);
+    padding: f.rem(24);
+    margin: 2rem auto;
+    border-radius: 16px;
+    background-color: $neutral-900;
+
+    &__rating {
+        display: flex;
+        flex-direction: column;
+        gap: f.rem(12);
+    }
+
+    &__rating__header {
+        display: flex;
+        flex-direction: column;
+        gap: f.rem(12);
+
+        img {
+            width: f.rem(40);
+            padding: f.rem(12);
+            border-radius: 50%;
+            background-color: $neutral-950;
+        }
+    }
+
+    &__header__title {
+        font-size: $fs-heading;
+        font-weight: $fw-bold;
+        color: $neutral-100;
+    }
+
+    &__rating__body__description {
+        font-size: $fs-body;
+        font-weight: $fw-regular;
+        color: $neutral-500;
+    }
+
+    &__rating__form {
+        display: flex;
+        flex-direction: column;
+        gap: f.rem(24);
+
+    }
+
+    &__rating__numbers {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    &__rating__number {
+        width: f.rem(40);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: f.rem(40);
+        padding: f.rem(12);
+        border-radius: 50%;
+        background-color: $neutral-950;
+        border: transparent;
+        color: $neutral-100;
+        cursor: pointer;
+        font-size: $fs-rating;
+        font-weight: $fw-bold;
+        transition: all .2s ease-in-out;
+
+        &:hover {
+            background-color: $primary-500;
+        }
+
+        &.active {
+            background-color: $neutral-100; 
+            color: $neutral-950;
+        }
+
+    }
+
+    &__rating__submit {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+    }
+
+    &__rating__submit__button {
+        width: 100%;
+        padding: f.rem(12);
+        background-color: $primary-500;
+        border: transparent;
+        color: $neutral-950;
+        cursor: pointer;
+        border-radius: f.rem(24);
+        text-transform: uppercase;
+        font-size: $fs-body;
+        font-weight: $fw-bold;
+        letter-spacing: f.rem(1);
+        transition: all .2s ease-in-out;
+
+        &:hover {
+            background-color: $neutral-100;
+        }
+    }
+    &__thankyou{
+        display: flex;
+        flex-direction: column;
+        gap: f.rem(48);
+        justify-content: center;
+        align-items: center;
+    }
+    &__thankyou__header {
+        display: flex;
+        flex-direction: column;
+        gap: f.rem(24);
+        justify-content: center;
+        align-items: center;
+    }
+    &__thankyou__header__rating{
+        font-size: $fs-body;
+        font-weight: $fw-bold;
+        color:$primary-500;
+        padding: f.rem(10);
+        border-radius: f.rem(24);
+        background-color: $neutral-950;
+    }
+    &__thankyou__body{
+        display: flex;
+        flex-direction: column;
+        gap: f.rem(12);
+        justify-content: center;
+        align-items: center;
+    }
+    &__thankyou__body__title{
+        font-size: $fs-heading;
+        font-weight: $fw-bold;
+        color:$neutral-100;
+    }
+    &__thankyou__body__description{
+        font-size: $fs-body;
+        font-weight: $fw-regular;
+        color:$neutral-500;
+        text-align: center;
+    }
+}

@@ -2,3 +2,39 @@
 @use '../global/colors' as *;
 @use '../utils/functions' as f;
 @use '../utils/mixins' as m;
+
+.CTA {
+    width: 100%;
+    margin: 2rem auto;
+    color: $neutral-500;
+    font-size: $fs-body;
+    font-weight: $fw-regular;
+    text-align: center;
+    letter-spacing: 1px;
+
+    span {
+        letter-spacing: 4px;
+        font-size: $fs-rating;
+        background-image: linear-gradient(to right, $primary-500, $neutral-950);
+        background-clip: text;
+        -webkit-background-clip: text;
+        background-size: 400% 200%;
+        color: transparent;
+        animation: gradient 3s ease infinite;
+        
+    }
+
+    @keyframes gradient {
+        0% {
+            background-position: 0% 50%;
+        }
+
+        25% {
+            background-position: 50% 0%;
+        }
+
+        100% {
+            background-position: 0% 50%;
+        }
+    }
+}
