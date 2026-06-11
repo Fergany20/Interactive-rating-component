@@ -16,36 +16,75 @@
 </head>
 
 <body>
+  <main class="main">
+    <!-- Rating state start -->
 
-  <!-- Rating state start -->
+    <section class="main__rating">
 
-  How did we do?
+      <!-- Rating state header -->
+      <section class="main__rating__header">
+        <img src="./images/icon-star.svg" alt="star">
+        <h1 class="main__header__title">How did we do?</h1>
+      </section>
 
-  Please let us know how we did with your support request. All feedback is appreciated
-  to help us improve our offering!
+      <!-- Rating state body  -->
+      <section class="main__rating__body">
+        <p class="main__rating__body__description">Please let us know how we did with your support request. All feedback
+          is appreciated to help us improve our offering!</p>
+      </section>
 
-  1 2 3 4 5
+      <!-- Rating state numbers -->
+      <section class="main__rating__form">
+        <div class="main__rating__numbers">
+          <button class="main__rating__number" id="btn-1">1</button>
+          <button class="main__rating__number" id="btn-2">2</button>
+          <button class="main__rating__number" id="btn-3">3</button>
+          <button class="main__rating__number" id="btn-4">4</button>
+          <button class="main__rating__number" id="btn-5">5</button>
+        </div>
+        <!-- Rating state submit -->
 
-  Submit
+        <div class="main__rating__submit">
+          <button class="main__rating__submit__button" id="submit">Submit</button>
+        </div>
+      </section>
+      <!-- Rating state end -->
+    </section>
 
-  <!-- Rating state end -->
+    <!-- =====================================================
+        ====================================================== 
+        ====================================================== -->
 
-  <!-- Thank you state start -->
+    <!-- Thank you state start -->
+    <section class="main__thankyou" id="thankUCard" style="display: none;">
 
-  You selected <!-- Add rating here --> out of 5
+      <!-- Thank you state header -->
+      <section class="main__thankyou__header">
+        <img src="./images/illustration-thank-you.svg" alt="thank you">
+        <p class="main__thankyou__header__rating" id="ratingResult"></p>
+      </section>
 
-  Thank you!
+      <!-- Thank you state header -->
+      <section class="main__thankyou__body">
+        <h2 class="main__thankyou__body__title">Thank you!</h1>
+          <p class="main__thankyou__body__description">We appreciate you taking the time to give a rating. If you ever
+            need
+            more support, don’t hesitate to get in touch!</p>
+      </section>
+    </section>
+    <!-- Thank you state end -->
 
-  We appreciate you taking the time to give a rating. If you ever need more support,
-  don’t hesitate to get in touch!
+  </main>
 
-  <!-- Thank you state end -->
+  <!-- =====================================================
+        ====================================================== 
+        ====================================================== -->
 
-
-  <footer class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
-    Coded by <a href="#">Your Name Here</a>.
+  <footer class="CTA">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge"><span>Frontend Mentor</span></a>.
+    Coded by <a href="https://github.com/Fergany20"><span>Ahmed Ramdan</span></a>.
   </footer>
+  <script src="./Js/logic.js"></script>
 </body>
 
 </html>
