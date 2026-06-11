@@ -1,0 +1,21 @@
+@use 'sass:math';
+
+@function rem($pixels) {
+    @if math.is-unitless($pixels) {
+        @return math.div($pixels, 16) * 1rem;
+    }
+
+    @else {
+        @error "Pixels must be a unitless number.";
+    }
+}
+
+@function em($pixels) {
+    @if math.is-unitless($pixels) {
+        @return math.div($pixels, 16) * 1em;
+    }
+
+    @else {
+        @error "Pixels must be a unitless number.";
+    }
+}

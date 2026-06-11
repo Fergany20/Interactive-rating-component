@@ -1,0 +1,13 @@
+// 1. Font Weights 
+$fw-regular: 400;
+$fw-medium: 500;
+$fw-bold: 700;
+
+// 2. Fluid Font Size clamp (fs)
+$fs-body: clamp(0.875rem, 0.8rem + 0.3vw, 0.938rem); // بين 14px و 15px
+$fs-heading: clamp(1.5rem, 1.3rem + 1vw, 1.75rem);   // بين 24px و 28px
+$fs-rating: clamp(0.938rem, 0.85rem + 0.4vw, 1rem);  // أرقام التقييم (14px لـ 16px)
+
+
+
+$ff-main: 'Overpass', sans-serif;
